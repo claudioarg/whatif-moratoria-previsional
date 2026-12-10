@@ -1,0 +1,39 @@
+{
+  "bulletin_edition": "09-2026",
+  "sipa_benefits": 7255078.0,
+  "sipa_mass": 5519606980102.0,
+  "sipa_mean": 760792.0,
+  "sipa_retirement_benefits": 5652286.0,
+  "sipa_pension_benefits": 1602792.0,
+  "moratoria_benefits": 4385684.0,
+  "moratoria_mass": 2217110430124.0,
+  "moratoria_mean": 505534.0,
+  "moratoria_retirement_benefits": 3835613.0,
+  "moratoria_pension_benefits": 550071.0,
+  "month": "Sep 2026",
+  "puam_mean": 420295.07450129115,
+  "puam_benefits": 227317.0,
+  "year": 2025,
+  "gdp_pesos": 850239798224875.1,
+  "pension_spending_gdp": 0.05683316147728652,
+  "moratoria_share_of_sipa_mass": 0.4016790394889726,
+  "coverage_table": "June 2025, ages 60-90",
+  "scenarios": {
+    "A. No moratoria, no fallback": {
+      "survivor_overlap": 0.0,
+      "puam_takeup": 0.0
+    },
+    "B. Keep survivor pensions": {
+      "survivor_overlap": 1.0,
+      "puam_takeup": 0.0
+    },
+    "C. B + half take PUAM": {
+      "survivor_overlap": 1.0,
+      "puam_takeup": 0.5
+    },
+    "D. B + all take PUAM": {
+      "survivor_overlap": 1.0,
+      "puam_takeup": 1.0
+    }
+  }
+}
